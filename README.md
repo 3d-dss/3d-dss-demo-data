@@ -1,6 +1,6 @@
 # 3D-DSS demo data — the Innertkirchen–Mettlen example
 
-The example project for the [3D Decision Support System](https://github.com/jschito/3D-DSS):
+The example project for the [3D Decision Support System](https://github.com/3d-dss/3d-dss):
 a 901 km² study area in the Bernese Oberland, the open datasets that make up its
 decision model, and the coarse elevation model it is rasterized onto.
 
