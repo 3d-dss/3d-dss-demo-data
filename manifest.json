@@ -1,19 +1,19 @@
 {
   "name": "3d-dss-demo",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Innertkirchen-Mettlen example project for the 3D-DSS",
   "layout": "EXAMPLE_DATA_DIR",
   "tarball": {
-    "file": "3d-dss-demo-1.3.0.tar.gz",
-    "bytes": 6296362,
-    "sha256": "daf3d36fab25d020a12d40ec37f8056a33442862b2d904c113bc3623a94c5c5f"
+    "file": "3d-dss-demo-1.4.0.tar.gz",
+    "bytes": 6330349,
+    "sha256": "cf062420abed4d79f7e0fe0a110cf20ece46d420908a56ab8617d9890242e6d8"
   },
   "files": [
-    { "path": "data_0_tables/ATTR.csv", "bytes": 4912, "sha256": "21d19a07c4cd9f2c9e33ae9a1b63bf0860dd1511b19fe6636d8d73e7933dba36" },
-    { "path": "data_0_tables/DEFAULT_PRESETS.json", "bytes": 7632, "sha256": "4630681aada223432b07faae1e42c6b3083bcadd6a5de1944ffd1308958e06a0" },
-    { "path": "data_0_tables/FC.csv", "bytes": 1768, "sha256": "521477b66a94e051ce306e60666984b963f8bd3f360c3e9aca9d6ad62510bbe4" },
-    { "path": "data_0_tables/MG.csv", "bytes": 2594, "sha256": "bff00d562ae5b30ee07182f9e712df3414d977fe181a45b923ac828dfafdc8e9" },
-    { "path": "data_0_tables/PROVENANCE.csv", "bytes": 4236, "sha256": "7b61d7c122fbbd48deb041124b10d9aec2612c25dc2c6466f0bd0b0bbaf2005e" },
+    { "path": "data_0_tables/ATTR.csv", "bytes": 5010, "sha256": "df60e4a0cda2112921f98aae5903214033efbe9233f90747d3867cdf804f3f3e" },
+    { "path": "data_0_tables/DEFAULT_PRESETS.json", "bytes": 8632, "sha256": "9bfa44456a077104c52a93102124dcd6f11b4210f8a464e3a9bdcba4db378dd5" },
+    { "path": "data_0_tables/FC.csv", "bytes": 1953, "sha256": "c388fc022398d49940f7bb7e5cd525f931a4d456835c1f61ff291e4b1543a419" },
+    { "path": "data_0_tables/MG.csv", "bytes": 2750, "sha256": "9bab425e6edc6f43f7e53792ed9ad81397d8bb667af547b74c9fc48d653fdf7e" },
+    { "path": "data_0_tables/PROVENANCE.csv", "bytes": 4613, "sha256": "6075b177b4bbe36c7a74026b11403b5244993dd890049d2daca847d51e770384" },
     { "path": "data_1_study_area/digital_elevation_model/swissALTI3D_20m.tif", "bytes": 2873035, "sha256": "1c0066d9a896ad46552c327b62bec7f55e3540cddfaf87a7ef038e668fd0245d" },
     { "path": "data_1_study_area/localities.json", "bytes": 1874, "sha256": "5c1e54bcda110efc388c5f50f2de4fd211eb5347e1df605e6e636ad15aad7d83" },
     { "path": "data_1_study_area/points.json", "bytes": 611, "sha256": "e122dee72398a82e8d6a12f7bf4ab9f90cf01248dc36cde9e698ac3090984322" },
@@ -30,6 +30,7 @@
     { "path": "data_2_data/Moorlandschaften.json", "bytes": 60361, "sha256": "0d68bfb9574753e80e50643b70d58f504704a32a8e3760abe95ba7808e9bf5c6" },
     { "path": "data_2_data/Park.json", "bytes": 205556, "sha256": "756e01dd87785911ab78460d907e3598ef9ba52230393f9a48542ae668d73e5f" },
     { "path": "data_2_data/TLM_Areale.json", "bytes": 211745, "sha256": "1df99625be8d2ace828d5cd094166629b289329658f7a07bd6148523409af6bb" },
+    { "path": "data_2_data/Unsuitable_Relief.json", "bytes": 220689, "sha256": "bc8f1d34057374e4fdd8d88a3cdf5a0dbf2ceefe190e78fe0bf3e38ffaa536b0" },
     { "path": "data_2_data/XYKGS_Objekte_merged_160815.json", "bytes": 240127, "sha256": "b044433e46e2aabb91f5cc5e493be709e8ca095bf7474e6df5bb4321b82db1b7" },
     { "path": "data_2_data/swissTLM3D_lakes.json", "bytes": 460911, "sha256": "c3220c1ec519816547f4b64733d13d6b9181c8cbda510e674170932cf58b90fd" },
     { "path": "data_2_data/swissTLM3D_rivers.json", "bytes": 464175, "sha256": "c1c05177a6602a76b50f1eae6521ae5ab9d94d928247c77041c78039f7745df3" }

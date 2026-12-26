@@ -16,7 +16,7 @@ Three reasons, in the order they matter:
    inventories is a property of the example, not of the system.
 2. **Lifecycle.** The demo can be re-cut, corrected and re-versioned without touching a line
    of the software, and the software can be released without re-releasing the data.
-3. **Size.** Today the payload is 24 MB (v1.2.0). It is intended to grow — a full-resolution
+3. **Size.** Today the payload is 24 MB (v1.4.0). It is intended to grow — a full-resolution
    swissALTI3D tile and TLM extracts are the obvious next additions — and none of that
    belongs in the history of a source repository.
 
@@ -28,7 +28,7 @@ payload/
                        control tables and default presets the seeder reads
   data_1_study_area/   study area, start/end points, substations, localities, and a
                        20 m swissALTI3D crop covering the area
-  data_2_data/         the source datasets the decision model is built from (16 since v1.2.0)
+  data_2_data/         the source datasets the decision model is built from (15 since v1.4.0)
 ```
 
 That layout is not arbitrary: it is exactly what `seed_example_project.py` expects to find,
