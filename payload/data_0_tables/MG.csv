@@ -15,3 +15,4 @@ ID,MERGE_GROUP,MAIN_OBJECTIVE,TARGET_CAT,BUF_MIN,BUF_TYPICAL,BUF_MAX,SHAPE_CHOIC
 43,Moorlandschaften,obj_protect_landscape,Environmental_Protection,50,200,500,lin,lin,lin,TRUE,FALSE,vector_data,FALSE,FALSE,1,1,FALSE,TRUE,TRUE
 44,Moorbiotope_national,obj_protect_environment,Environmental_Protection,50,200,500,lin,lin,lin,TRUE,FALSE,vector_data,Moore,1,1,1,FALSE,TRUE,TRUE
 45,Lakes,obj_ensure_implementability,Technical_Implementability,50,100,200,lin,lin,lin,TRUE,FALSE,vector_data,Gewaesser,1,1,1,FALSE,TRUE,TRUE
+46,Unsuitable_Relief,obj_ensure_implementability,Technical_Implementability,50,100,200,lin,lin,lin,TRUE,FALSE,vector_data,FALSE,FALSE,1,1,FALSE,FALSE,FALSE

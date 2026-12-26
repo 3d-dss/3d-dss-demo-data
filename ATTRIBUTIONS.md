@@ -52,6 +52,7 @@ compatible with the Swiss legal basis (GeoIG / GeoIV).
 | `Gebaeude_OMEN.json` | Inhabited buildings: swissTLM3D 2026-02 footprints holding a building of the Federal Register of Buildings and Dwellings (GWR) with a residential use or workplaces, and GWR buildings without a footprint | Federal Statistical Office (BFS/FSO) and swisstopo | GWR: *"Freie Nutzung. Quellenangabe ist Pflicht"* (open use, commercial included, **cite the source**); swisstopo `terms_by` |
 | `Earthquake_Zones.gpkg` | Seismic zones per building standard SIA 261 | BAFU/FOEN (with SED) | `terms_open` |
 | `Building_Zones.json` | Building zones Switzerland (harmonised) — *Bauzonen Schweiz (harmonisiert)*, data status 1 January 2022 | Federal Office for Spatial Development (ARE), compiled from the cantonal spatial-planning offices | `terms_by` — **cite the source** ⚠ see its section |
+| `Unsuitable_Relief.json` | Unsuitable relief: the terrain at or above 1 400 m above sea level or 55° steep or steeper, derived by the 3D DSS from the bundled swissALTI3D crop (since payload v1.4.0) | swisstopo | `terms_by` — **cite the source** |
 
 Every dataset above is a **federal publication**. That is deliberate — see the exclusions below.
 One of them, `Building_Zones.json`, is a federal publication *of cantonal source data*; why that
@@ -71,6 +72,22 @@ swissTLM3D is `terms_by`; the IVS is `terms_open` on opendata.swiss (its downloa
 older general federal disclaimer — the publisher's opendata.swiss terms are the later statement);
 the GWR download's `license.pdf` says "Freie Nutzung. Quellenangabe ist Pflicht". The 3D-DSS
 repository's `ATTRIBUTIONS.md` and its `scripts/build_example_*.py` say how each file was cut.
+
+## Unsuitable relief (`payload/data_2_data/Unsuitable_Relief.json`)
+
+Added in payload v1.4.0 (2026-12-26). This file is not a download from a provider: it is the layer the 3D DSS
+derives from the elevation model in this payload (`swissALTI3D_20m.tif`, © swisstopo) when it prepares the
+example project, with the software's default limits of disadvantageous terrain: every cell at or above
+1 400 m above sea level or with a slope of 55° or more, as 139 polygons covering 211 km² of the 901 km²
+study area. The 3D DSS repository's `scripts/build_example_relief.py` says how it is cut.
+
+It is a derivative of swissALTI3D and carries that dataset's terms and credit line (`terms_by`, source:
+Federal Office of Topography swisstopo). The criterion itself, terrain where a line cannot reasonably be
+built, is one of the original research project's, where the layer was made the same way from the elevation
+model the project used; the two agree on 206 km².
+
+The example's default presets forbid it for both technologies. That keeps the example's lines in the valleys
+and off the Pilatus, which no weighting of the other criteria does.
 
 ## Building zones (`payload/data_2_data/Building_Zones.json`)
 

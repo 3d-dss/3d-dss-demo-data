@@ -13,3 +13,4 @@ ID,FC_NAME,CAT_NAME,DESCRIPTION,FEATURE_TYPE,ORTHOGONAL,STREET_NETWORK
 218,Flachmoore,Environmental_Protection,Fens of national importance (BAFU),Polygon,FALSE,FALSE
 219,swissTLM3D_lakes,Technical_Implementability,Lakes - swissTLM3D land cover OBJEKTART 10 standing water (swisstopo 2018),Polygon,FALSE,FALSE
 220,swissTLM3D_rivers,Technical_Implementability,River surfaces - swissTLM3D land cover OBJEKTART 5 flowing water (swisstopo 2018),Polygon,FALSE,FALSE
+221,Unsuitable_Relief,Technical_Implementability,Unsuitable relief - terrain at or above 1 400 m or steeper than 55 degrees (derived from swissALTI3D by the 3D DSS),Polygon,FALSE,FALSE
